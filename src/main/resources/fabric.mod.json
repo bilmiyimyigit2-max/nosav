@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "nosavmodu",
+  "version": "${version}",
+  "name": "nosavmodu",
+  "description": "If your inventory holds an item with Knockback, every item hits with that Knockback level. Toggle with a key. Install on both client and server.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nosavmodu.NoSavMod"],
+    "client": ["com.nosavmodu.NoSavClient"]
+  },
+  "mixins": ["nosavmodu.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
